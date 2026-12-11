@@ -1,3 +1,16 @@
+Catatan Rilis v2612.1.0 (belum dirilis) :
+
+### KEAMANAN :
+1. Perbaiki XSS: ganti output kasar (`{!! !!}`) dengan `@json()` untuk data JavaScript di widgets/peta_wilayah_desa (`$desa['path']`) dan widgets/keuangan (`$widget_keuangan['data']`).
+2. Catatan risiko widget HTML custom (posisi.blade.php) — output kasar disengaja agar HTML admin dapat dirender; isi widget harus disaring saat disimpan.
+
+### TEKNIS :
+1. Upgrade aset front-end: jQuery 1.11.1 → 3.7.1, Bootstrap JS 3.3.1 → 3.4.1, Bootstrap CSS → 3.3.7, FontAwesome 4.2.0 → 4.7.0 (disinkronkan dengan OpenSID v2612.0.1).
+2. Hapus duplikasi aset: FontAwesome 2×, Fancybox CDN 2×.
+3. Hapus shim IE (html5shiv / respond.js).
+4. Sync THEME_VERSION ke v2612.0.1 di commons/meta.blade.php.
+5. Konsolideri paginasi: 4 varian → 2 aktif (pagination manual untuk 5 halaman-tema, pagination_default untuk artikel); hapus pagination-tailwind + paging (tidak ada referensi).
+
 Catatan Rilis v2612.0.1 :
 
 ### KOMPATIBILITAS :
