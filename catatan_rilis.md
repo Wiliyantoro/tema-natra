@@ -1,3 +1,11 @@
+Catatan Rilis v2612.0.1 :
+
+### KOMPATIBILITAS :
+1. Sinkronisasi versi tema dengan OpenSID v2612.0.1 (theme.json versi 2612.0.1; label RETIRED dihapus karena pengembangan dilanjutkan).
+
+### TEKNIS :
+1. Tambah view aktivasi (resources/views/aktivasi.blade.php) agar aktivasi tema dari admin tidak error 500 (view theme::aktivasi sebelumnya tidak ada).
+
 Catatan Rilis v2611.0.0 :
 
 ### KOMPATIBILITAS :

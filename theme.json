@@ -1,8 +1,8 @@
 {
     "name": "Tema Natra",
-    "description": "Tema resmi OpenSID Natra (RETIRED - tidak lagi dikembangkan aktif, tidak dijamin kompatibel dengan rilis OpenSID terbaru)",
-    "thumbnail": "https://raw.githubusercontent.com/OpenSID/tema-natra/v2603.0.1/assets/thumbnail/preview-1.jpg",
+    "description": "Tema resmi OpenSID Natra untuk OpenSID v2612.x",
+    "thumbnail": "https://raw.githubusercontent.com/OpenSID/tema-natra/master/assets/thumbnail/preview-1.jpg",
     "price": "Rp. 0",
-    "version": "2611.0.0",
+    "version": "2612.0.1",
     "package": "tema-natra"
 }
