@@ -1,5 +1,5 @@
 @php defined('BASEPATH') || exit('No direct script access allowed'); @endphp
-@php defined('THEME_VERSION') or define('THEME_VERSION', 'v2611.0.0') @endphp
+@php defined('THEME_VERSION') or define('THEME_VERSION', 'v2612.0.1') @endphp
 @php defined('FOTO_TIDAK_TERSEDIA') or define('FOTO_TIDAK_TERSEDIA', theme_config('foto_tidak_tersedia') ? base_url(theme_config('foto_tidak_tersedia')) : asset('images/404-image-not-found.jpg')) @endphp
 @php $desa_title =  ucwords(setting('sebutan_desa')) . ' '. $desa['nama_desa'] . ' '. ucwords(setting('sebutan_kecamatan')) . ' '. $desa['nama_kecamatan'] . ' '. ucwords(setting('sebutan_kabupaten')) . ' '. $desa['nama_kabupaten']; @endphp
 
@@ -52,7 +52,7 @@
     <meta property="og:description" content="{{ setting('website_title') . ' ' . $desa_title }}" />
 @endif
 <script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ if (window.scrollY == 0) window.scrollTo(0,1); } </script>
-<script language='javascript' src="{{ asset('front/js/jquery.min.js') }}"></script>
+<script src="{{ theme_asset('js/jquery.min.js') }}"></script>
 <script language='javascript' src="{{ asset('front/js/jquery.cycle2.min.js') }}"></script>
 <script language='javascript' src="{{ asset('front/js/jquery.cycle2.carousel.js') }}"></script>
 <script src="{{ theme_asset('js/bootstrap.min.js') }}"></script>
@@ -162,7 +162,3 @@
     });
 </script>
 
-<!--[if lt IE 9]>
-<script src="{{ theme_asset('js/html5shiv.min.js') }}"></script>
-<script src="{{ theme_asset('js/respond.min.js') }}"></script>
-<![endif]-->
