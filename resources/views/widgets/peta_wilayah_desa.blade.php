@@ -47,7 +47,7 @@
     }).addTo(wilayah_desa);
 
     @if (!empty($desa['path']))
-        var polygon_desa = {!! $desa['path'] !!};
+        var polygon_desa = @json($desa['path']);
         var kantor_desa = L.polygon(polygon_desa, style_polygon).bindTooltip("Wilayah {{ ucwords(setting('sebutan_desa')) }}").addTo(wilayah_desa);
         wilayah_desa.fitBounds(kantor_desa.getBounds());
     @endif

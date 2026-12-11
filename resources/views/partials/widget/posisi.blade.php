@@ -11,6 +11,8 @@
                         </div>
                         <div class="box-body">
                             {!! html_entity_decode($widget['isi']) !!}
+                            {{-- Catatan: widget jenis 3 (HTML custom) disengaja output kasar agar HTML admin dapat dirender.
+                                 Pastikan isi widget telah disaring saat disimpan untuk mencegah XSS. --}}
                         </div>
                     </div>
                 @else

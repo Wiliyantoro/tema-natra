@@ -142,7 +142,7 @@
     </div>
 
     <script type="text/javascript">
-        var rawData = {!! $widget_keuangan['data'] !!};
+        var rawData = @json($widget_keuangan['data']);
         var year = "{{ $widget_keuangan['tahun_terbaru'] }}";
         let tipe = "pelaksanaan"
 
