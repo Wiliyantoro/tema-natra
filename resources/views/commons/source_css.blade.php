@@ -22,4 +22,3 @@
 <link rel="stylesheet" href="{{ asset('css/mapbox-gl.css') }}" />
 <link rel="stylesheet" href="{{ asset('css/peta.css') }}">
 <link rel="stylesheet" href="{{ asset('bootstrap/css/dataTables.bootstrap.min.css') }}">
-<link rel="stylesheet" href="{{ asset('assets/css/natra-modern.css') }}">
