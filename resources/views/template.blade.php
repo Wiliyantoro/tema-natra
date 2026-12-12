@@ -11,9 +11,7 @@
     @include('theme::commons.loading_screen')
 
     <div class="site-wrapper natra-bg-light natra-min-vh-100">
-        <header id="header" data-has-bg="{{ setting('latar_website') ? 'true' : 'false' }}" class="natra-transition">
-            @include('theme::commons.header')
-        </header>
+        @include('theme::commons.header')
 
         <main class="site-main natra-p-4">
             <div class="container natra-max-w-7xl natra-mx-auto">
