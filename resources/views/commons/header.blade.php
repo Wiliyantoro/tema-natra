@@ -3,10 +3,13 @@
     $bg_header = $latar_website ?? '';
 @endphp
 
+@php
+    $bg_header = $latar_website ?? '';
+    $bg_image = $bg_header ? "url('{{ $bg_header }}')" : 'none';
+    $overlay = $bg_header ? 'linear-gradient(rgba(31, 41, 55, 0.4), rgba(31, 41, 55, 0.4)), ' : '';
+@endphp
 <div class="container">
-    <header style="background-image: url({{ $bg_header }}); background-position: center; background-size: cover; background-repeat: no-repeat; position: relative; color: #fff;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; height: 100%; background: rgba(31, 41, 55, .6);">
-        </div>
+    <header style="background-image: {{ $overlay }}{{ $bg_image }}; background-position: center; background-size: cover; background-repeat: no-repeat; position: relative; color: #fff;">
 
         @include('theme::commons.category_menu')
 
