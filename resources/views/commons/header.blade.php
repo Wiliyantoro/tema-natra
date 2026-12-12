@@ -1,11 +1,10 @@
 @php defined('BASEPATH') || exit('No direct script access allowed'); @endphp
 @php
     $latar_file = setting('latar_website') ?? '';
-    $bg_header = $latar_file ? asset('assets/front/css/images/' . $latar_file) : '';
-    $bg_image = $bg_header ? "url('{{ $bg_header }}')" : 'none';
-    $overlay = $bg_header ? 'linear-gradient(rgba(31, 41, 55, 0.4), rgba(31, 41, 55, 0.4)), ' : '';
+    $bg_header = $latar_file ? asset('front/css/images/' . $latar_file) : '';
+    $has_bg = (bool) $bg_header;
 @endphp
-<header style="background-image: {{ $overlay }}{{ $bg_image }}; background-position: center; background-size: cover; background-repeat: no-repeat; position: relative; color: #fff;">
+<header style="background-image: @if($has_bg)linear-gradient(rgba(31, 41, 55, 0.4), rgba(31, 41, 55, 0.4)), url('{{ $bg_header }}')@else none @endif; background-position: center; background-size: cover; background-repeat: no-repeat; position: relative; color: #fff;">
 
         @include('theme::commons.category_menu')
 
