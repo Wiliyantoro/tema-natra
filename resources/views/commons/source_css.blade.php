@@ -23,3 +23,4 @@
 <link rel="stylesheet" href="{{ asset('css/peta.css') }}">
 <link rel="stylesheet" href="{{ asset('bootstrap/css/dataTables.bootstrap.min.css') }}">
 <link rel="stylesheet" href="{{ theme_asset('css/custom.css') }}">
+<link rel="stylesheet" href="{{ theme_asset('css/natra-modern.css') }}">

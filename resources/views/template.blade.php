@@ -1,25 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     @include('theme::commons.meta')
-    <!-- </head> -->
 </head>
 
 <body onLoad="renderDate()">
     @include('theme::commons.loading_screen')
-    <div class="site-wrapper" style="background-color: #f6f6f6; padding: 0 15px; overflow: auto;">
-        <header id="header" style="margin-bottom: 20px;">
+
+    <div class="site-wrapper natra-bg-light natra-min-vh-100">
+        <header id="header" data-has-bg="{{ setting('latar_website') ? 'true' : 'false' }}" class="natra-transition">
             @include('theme::commons.header')
         </header>
-        <div style="margin-top: 20px;">
-            @yield('layout')
-        </div>
+
+        <main class="site-main natra-p-4">
+            <div class="container natra-max-w-7xl natra-mx-auto">
+                @yield('layout')
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            @include('theme::commons.footer')
+        </footer>
     </div>
-    <footer id="footer">
-        @include('theme::commons.footer')
-    </footer>
+
     @include('theme::commons.meta_footer')
     <script type="text/javascript">
         function printDiv(divName) {
