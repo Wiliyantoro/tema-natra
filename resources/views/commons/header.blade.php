@@ -1,10 +1,7 @@
 @php defined('BASEPATH') || exit('No direct script access allowed'); @endphp
 @php
-    $bg_header = $latar_website ?? '';
-@endphp
-
-@php
-    $bg_header = $latar_website ?? '';
+    $latar_file = $latar_website ?? '';
+    $bg_header = $latar_file ? asset('assets/front/css/images/' . $latar_file) : '';
     $bg_image = $bg_header ? "url('{{ $bg_header }}')" : 'none';
     $overlay = $bg_header ? 'linear-gradient(rgba(31, 41, 55, 0.4), rgba(31, 41, 55, 0.4)), ' : '';
 @endphp
