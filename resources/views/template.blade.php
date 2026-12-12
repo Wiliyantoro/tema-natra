@@ -9,8 +9,8 @@
 
 <body onLoad="renderDate()">
     @include('theme::commons.loading_screen')
-    <div class="site-wrapper" style="background-color: #f6f6f6; padding: 0 15px;">
-        <header id="header">
+    <div class="site-wrapper" style="background-color: #f6f6f6; padding: 0 15px; overflow: auto;">
+        <header id="header" style="margin-bottom: 20px;">
             @include('theme::commons.header')
         </header>
         <div style="margin-top: 20px;">
