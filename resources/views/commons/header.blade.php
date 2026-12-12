@@ -8,8 +8,7 @@
     $bg_image = $bg_header ? "url('{{ $bg_header }}')" : 'none';
     $overlay = $bg_header ? 'linear-gradient(rgba(31, 41, 55, 0.4), rgba(31, 41, 55, 0.4)), ' : '';
 @endphp
-<div class="container">
-    <header style="background-image: {{ $overlay }}{{ $bg_image }}; background-position: center; background-size: cover; background-repeat: no-repeat; position: relative; color: #fff;">
+<header style="background-image: {{ $overlay }}{{ $bg_image }}; background-position: center; background-size: cover; background-repeat: no-repeat; position: relative; color: #fff;">
 
         @include('theme::commons.category_menu')
 
@@ -69,4 +68,3 @@
     </header>
     @include('theme::commons.main_menu')
     @include('theme::commons.mobile_menu')
-</div>

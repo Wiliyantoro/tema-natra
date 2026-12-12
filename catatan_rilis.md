@@ -7,6 +7,7 @@ Catatan Rilis v2612.1.0 (belum dirilis) :
 ### TEKNIS :
 1. Upgrade aset front-end: jQuery 1.11.1 → 3.7.1, Bootstrap JS 3.3.1 → 3.4.1, Bootstrap CSS → 3.3.7, FontAwesome 4.2.0 → 4.7.0 (disinkronkan dengan OpenSID v2612.0.1).
 2. Perbaiki overlay header: ganti div overlay terpisah (`rgba(31, 41, 55, 0.6)`) dengan CSS linear-gradient pada `background-image` header, hanya diterapkan saat ada latar header (`latar_website`), opacity 0.4 — menghilangkan efek overlay gelap yang tidak merata di halaman publik.
+3. Perbaiki layout halaman: hapus nested `<div class="container">` di `header.blade.php` (double container dengan `template.blade.php`), ganti outer container di `template.blade.php` menjadi `site-wrapper` dengan padding konsisten `0 15px`, dan tambah `margin-top: 20px` antara header dan konten — memperbaiki jarak header dan artikel yang nempel, serta batas kiri yang tidak selaras dengan header.
 2. Hapus duplikasi aset: FontAwesome 2×, Fancybox CDN 2×.
 3. Hapus shim IE (html5shiv / respond.js).
 4. Sync THEME_VERSION ke v2612.0.1 di commons/meta.blade.php.
