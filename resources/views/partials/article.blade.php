@@ -26,6 +26,10 @@
             @endif
         </div>
         <div class="title_text">{!! $post['isi'] !!}</div>
+        {{-- Catatan: $post['isi] berisi HTML dari editor rich text, disengaja output kasar
+             agar format artikel (tag <p>, <img>, <a>, dll.) tampil benar.
+             RISIKO XSS: pastikan isi artikel telah disaring/sanitasi sebelum disimpan
+             di sisi controller/admin, bukan hanya di sini. --}}
         @for ($i = 1; $i <= 3; $i++)
             @if ($post['gambar' . $i] && is_file(LOKASI_FOTO_ARTIKEL . 'sedang_' . $post['gambar' . $i]))
                 <div class="sampul">

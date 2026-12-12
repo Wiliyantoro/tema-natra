@@ -24,6 +24,9 @@
                         </a>
                         <div style="text-align: justify;" class="hidden-sm hidden-xs">
                             {!! $abstrak_headline !!} ...
+                            {{-- Catatan: $abstrak_headline berisi HTML dari editor rich text,
+                                 disengaja output kasar. RISIKO XSS: pastikan abstrak telah
+                                 disaring/sanitasi sebelum disimpan. --}}
                         </div>
                     </div>
                 </li>

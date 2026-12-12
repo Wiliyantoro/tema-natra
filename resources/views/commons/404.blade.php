@@ -53,5 +53,7 @@
         <h1>PEMBERITAHUAN</h1>
         <h3>{{ $judulPesan ?: 'Menu Belum Aktif' }}</h3>
         <p class="wow fadeInLeftBig">{!! $isiPesan ?: "Ikut Panduan berikut untuk mengaktifkan Menu Dinamis <br> <a href='https://panduan.opendesa.id/opensid/halaman-administrasi/admin-web/menu' target='_blank'>Link Panduan</a>" !!}</p>
+        {{-- Catatan: output kasar disengaja karena $isiPesan berisi pesan panduan hardcode
+             dari sistem (bukan input user langsung), aman dari XSS. --}}
     </div>
 </main>

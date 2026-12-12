@@ -78,6 +78,9 @@
                         @endif
                     </div>
                     <div class="title_text">{!! $single_artikel['isi'] !!}</div>
+                    {{-- Catatan: $single_artikel['isi] berisi HTML dari editor rich text,
+                         disengaja output kasar agar format artikel tampil benar.
+                         RISIKO XSS: pastikan isi telah disaring/sanitasi sebelum disimpan. --}}
                     @if ($single_artikel['dokumen'] != '' && is_file(LOKASI_DOKUMEN . $single_artikel['dokumen']))
                         <p>Unduh Lampiran:<br><a href='{{ ci_route('first.unduh_dokumen_artikel', $single_artikel['id']) }}' title="">{{ $single_artikel['link_dokumen'] }}</a></p>
                     @endif
