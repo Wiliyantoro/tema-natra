@@ -39,7 +39,6 @@
                     <a href="{{ site_url('layanan-mandiri') }}" class="btn btn-primary btn-block" style="margin-bottom: 10px;">Layanan
                         Mandiri <i class="fa fa-external-link ml-1"></i></a>
                 @endif
-                <a href="{{ site_url('siteman') }}" class="btn btn-danger btn-block">Login Admin <i class="fa fa-external-link ml-1"></i></a>
             </div>
         </div>
     </div>
