@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="{{ theme_asset('css/slick.css') }}">
 <link rel="stylesheet" href="{{ theme_asset('css/theme.min.css') }}">
 <link rel="stylesheet" href="{{ theme_asset('css/style.min.css') }}">
-<link rel='stylesheet' href="{{ asset('css/font-awesome.min.css') }}" />
+{{-- FontAwesome sudah dimuat dari assets core (4.7.0, identik) — tidak diulang di sini. --}}
 <link rel="stylesheet" href="{{ asset('css/leaflet.css') }}" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
 <link rel="stylesheet" href="{{ asset('css/mapbox-gl.css') }}" />
