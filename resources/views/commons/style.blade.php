@@ -1,4 +1,4 @@
-@php $warna_dasar = theme_config('warna_dasar', '#e64946'); @endphp
+@php $warna_dasar = theme_config('warna_dasar', '#4f46e5'); @endphp
 
 <style type="text/css">
     #jam {

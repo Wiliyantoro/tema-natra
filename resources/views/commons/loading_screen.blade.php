@@ -7,7 +7,7 @@
         <div style="
             width: 100px;
             height: 100px;
-            border: 4px solid #e64946;
+            border: 4px solid var(--natra-primary, #4f46e5);
             border-top: 4px solid transparent;
             border-radius: 50%;
             position: absolute;
@@ -53,7 +53,13 @@
 @push('scripts')
     <script>
         (function() {
+            var sudah = false;
+
             function sembunyikanLoading() {
+                if (sudah) {
+                    return;
+                }
+                sudah = true;
                 var layar = document.getElementById('natra-loading-screen');
                 if (!layar) {
                     return;
@@ -61,9 +67,17 @@
                 layar.style.opacity = '0';
                 setTimeout(function() {
                     layar.style.display = 'none';
-                }, 300);
+                }, 250);
             }
-            setTimeout(sembunyikanLoading, 1500);
+
+            // Hilang begitu DOM siap; batas 1,2 detik hanya sebagai jaring pengaman.
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', sembunyikanLoading);
+            } else {
+                sembunyikanLoading();
+            }
+            window.addEventListener('load', sembunyikanLoading);
+            setTimeout(sembunyikanLoading, 1200);
         })();
     </script>
 @endpush

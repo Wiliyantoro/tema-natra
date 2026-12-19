@@ -2,16 +2,25 @@
 @php
     $pengumumanPopup = ['kunci' => '', 'data' => []];
 
+    // Pengumuman bersifat pelengkap: bila helper gagal (mis. query diblokir core,
+    // tabel belum dimigrasi, atau data belum tersedia), beranda tetap tampil normal.
     if (function_exists('pengumuman') && in_array(request()->path(), ['/', ''], true) && empty($cari) && (int) request()->input('page', 1) <= 1) {
-        $pengumumanPopup = pengumuman();
+        try {
+            $hasilPengumuman = pengumuman();
+            if (is_array($hasilPengumuman)) {
+                $pengumumanPopup = $hasilPengumuman;
+            }
+        } catch (\Throwable $e) {
+            $pengumumanPopup = ['kunci' => '', 'data' => []];
+        }
     }
 @endphp
 
 @if (count($pengumumanPopup['data']) > 0)
     <style>
         #pengumuman-popup {
-            --pengumuman-aksen: var(--primary-base-color, #e64946);
-            --pengumuman-aksen-gelap: var(--primary-darken-color, #c93a37);
+            --pengumuman-aksen: var(--natra-primary, #4f46e5);
+            --pengumuman-aksen-gelap: var(--natra-primary-dark, #4338ca);
             --pengumuman-kartu: #ffffff;
             --pengumuman-teks: #1f2937;
             --pengumuman-judul: #111827;

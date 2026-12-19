@@ -5,10 +5,10 @@
 @if (theme_config('pintasan_masuk', true))
     <div class="single_bottom_rightbar">
         <h2><i class="fa fa-lock"></i>&ensp;MASUK</h2>
-        <div class="tab-pane fade in active">
+        <div class="tab-pane fade in active natra-pintasan-masuk">
             <a href="{{ site_url('siteman') }}" class="btn btn-primary btn-block" rel="noopener noreferrer" target="_blank">ADMIN</a>
             @if ((bool) setting('layanan_mandiri'))
-                <a href="{{ site_url('layanan-mandiri') }}" class="btn btn-success btn-block" rel="noopener noreferrer" target="_blank">LAYANAN MANDIRI</a>
+                <a href="{{ site_url('layanan-mandiri') }}" class="btn btn-outline btn-block" rel="noopener noreferrer" target="_blank">LAYANAN MANDIRI</a>
             @endif
         </div>
     </div>
